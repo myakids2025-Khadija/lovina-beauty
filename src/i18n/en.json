@@ -1,0 +1,183 @@
+{
+  "nav": {
+    "home": "Home",
+    "shop": "Shop",
+    "blog": "Blog",
+    "account": "My Account",
+    "cart": "Cart",
+    "search": "Search...",
+    "admin": "Admin"
+  },
+  "announcement": {
+    "freeShipping": "Free shipping on orders over 6,000 DA",
+    "cod": "Cash on delivery available"
+  },
+  "hero": {
+    "title": "SAY GOODBYE TO ACNE",
+    "subtitle": "Anti-acne skincare made with goat milk and natural ingredients",
+    "cta": "Discover our products",
+    "ctaSecondary": "The complete routine"
+  },
+  "marquee": {
+    "item1": "Formulated to fight acne",
+    "item2": "100% natural ingredients",
+    "item3": "Trusted by 60,000+ women",
+    "item4": "Suitable for sensitive skin",
+    "item5": "Made in Algeria 🇩🇿"
+  },
+  "sections": {
+    "bestSellers": "Best Sellers",
+    "testimonials": "They love Lovina Skin",
+    "trust": "Why choose us",
+    "newsletter": "Stay connected",
+    "newsletterSub": "Get our exclusive offers and beauty tips",
+    "relatedProducts": "You might also like"
+  },
+  "product": {
+    "addToCart": "Add to cart",
+    "buyNow": "Buy now",
+    "description": "Description",
+    "ingredients": "Ingredients",
+    "howToUse": "How to use",
+    "reviews": "Customer reviews",
+    "inStock": "In stock",
+    "outOfStock": "Out of stock",
+    "quantity": "Quantity",
+    "quickView": "Quick view",
+    "viewAll": "View all",
+    "filter": "Filter",
+    "sortBy": "Sort by",
+    "priceAsc": "Price: low to high",
+    "priceDesc": "Price: high to low",
+    "newest": "Newest",
+    "popular": "Most popular",
+    "noResults": "No products found"
+  },
+  "cart": {
+    "title": "Your Cart",
+    "empty": "Your cart is empty",
+    "subtotal": "Subtotal",
+    "shipping": "Shipping",
+    "free": "Free",
+    "total": "Total",
+    "checkout": "Proceed to checkout",
+    "continueShopping": "Continue shopping",
+    "remove": "Remove",
+    "promoCode": "Promo code",
+    "apply": "Apply",
+    "addMore": "Add {{amount}} DA more for free shipping!"
+  },
+  "checkout": {
+    "title": "Checkout",
+    "personalInfo": "Personal information",
+    "firstName": "First name",
+    "lastName": "Last name",
+    "phone": "Phone",
+    "email": "Email (optional)",
+    "delivery": "Delivery address",
+    "wilaya": "Wilaya",
+    "commune": "Commune",
+    "address": "Full address",
+    "deliveryMethod": "Delivery method",
+    "stopDesk": "Stop Desk (Office pickup)",
+    "homeDelivery": "Home delivery",
+    "payment": "Payment",
+    "cod": "Cash on delivery (COD)",
+    "cib": "CIB/Dahabia card",
+    "baridimob": "BaridiMob",
+    "orderSummary": "Order summary",
+    "placeOrder": "Place order",
+    "notes": "Notes (optional)"
+  },
+  "order": {
+    "confirmed": "Order confirmed!",
+    "thankYou": "Thank you for your order",
+    "orderNumber": "Order number",
+    "trackingInfo": "You will receive an SMS with tracking details.",
+    "backToShop": "Back to shop"
+  },
+  "auth": {
+    "login": "Log in",
+    "register": "Sign up",
+    "email": "Email",
+    "password": "Password",
+    "confirmPassword": "Confirm password",
+    "forgotPassword": "Forgot password?",
+    "noAccount": "Don't have an account?",
+    "hasAccount": "Already have an account?",
+    "logout": "Log out"
+  },
+  "account": {
+    "title": "My Account",
+    "orders": "My orders",
+    "wishlist": "My wishlist",
+    "addresses": "My addresses",
+    "profile": "My profile",
+    "noOrders": "No orders yet",
+    "orderStatus": {
+      "pending": "Pending",
+      "confirmed": "Confirmed",
+      "shipped": "Shipped",
+      "delivered": "Delivered",
+      "cancelled": "Cancelled"
+    }
+  },
+  "blog": {
+    "title": "Beauty Blog",
+    "readMore": "Read more",
+    "share": "Share",
+    "relatedPosts": "Related posts"
+  },
+  "admin": {
+    "dashboard": "Dashboard",
+    "products": "Products",
+    "orders": "Orders",
+    "customers": "Customers",
+    "analytics": "Analytics",
+    "totalRevenue": "Total revenue",
+    "totalOrders": "Total orders",
+    "totalCustomers": "Total customers",
+    "avgOrder": "Average order",
+    "recentOrders": "Recent orders",
+    "topProducts": "Top selling products"
+  },
+  "trust": {
+    "delivery": "Delivery to 58 Wilayas",
+    "deliveryDesc": "Fast delivery across all of Algeria",
+    "payment": "Cash on delivery",
+    "paymentDesc": "Pay only when you receive your order",
+    "natural": "100% Natural",
+    "naturalDesc": "Certified natural ingredients",
+    "support": "24/7 Support",
+    "supportDesc": "We're here to help you"
+  },
+  "footer": {
+    "about": "About us",
+    "aboutText": "Lovina Skin, an Algerian natural anti-acne skincare brand. Our products are formulated with natural ingredients for healthy, glowing skin.",
+    "quickLinks": "Quick links",
+    "customerService": "Customer service",
+    "contact": "Contact",
+    "faq": "FAQ",
+    "shippingPolicy": "Shipping policy",
+    "returnPolicy": "Return policy",
+    "terms": "Terms & conditions",
+    "privacy": "Privacy policy",
+    "followUs": "Follow us",
+    "rights": "© 2026 Lovina Skin. All rights reserved.",
+    "madeIn": "Made with ❤️ in Algeria"
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "Something went wrong",
+    "success": "Success",
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "add": "Add",
+    "close": "Close",
+    "submit": "Submit",
+    "da": "DA",
+    "search": "Search"
+  }
+}

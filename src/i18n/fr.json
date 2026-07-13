@@ -1,0 +1,183 @@
+{
+  "nav": {
+    "home": "Accueil",
+    "shop": "Boutique",
+    "blog": "Blog",
+    "account": "Mon compte",
+    "cart": "Panier",
+    "search": "Rechercher...",
+    "admin": "Administration"
+  },
+  "announcement": {
+    "freeShipping": "Livraison offerte à partir de 6 000 DA",
+    "cod": "Paiement à la livraison disponible"
+  },
+  "hero": {
+    "title": "DIS STOP À L'ACNÉ",
+    "subtitle": "Skincare anti-acné à base de lait de chèvre et d'ingrédients naturels",
+    "cta": "Découvrir nos produits",
+    "ctaSecondary": "La routine complète"
+  },
+  "marquee": {
+    "item1": "Formulé pour combattre l'acné",
+    "item2": "Ingrédients 100% naturels",
+    "item3": "Adopté par +60 000 femmes",
+    "item4": "Convient aux peaux sensibles",
+    "item5": "Made in Algeria 🇩🇿"
+  },
+  "sections": {
+    "bestSellers": "Meilleures Ventes",
+    "testimonials": "Elles adorent Lovina Skin",
+    "trust": "Pourquoi nous choisir",
+    "newsletter": "Restez connectée",
+    "newsletterSub": "Recevez nos offres exclusives et conseils beauté",
+    "relatedProducts": "Vous aimerez aussi"
+  },
+  "product": {
+    "addToCart": "Ajouter au panier",
+    "buyNow": "Commander maintenant",
+    "description": "Description",
+    "ingredients": "Ingrédients",
+    "howToUse": "Mode d'emploi",
+    "reviews": "Avis clients",
+    "inStock": "En stock",
+    "outOfStock": "Rupture de stock",
+    "quantity": "Quantité",
+    "quickView": "Aperçu rapide",
+    "viewAll": "Voir tout",
+    "filter": "Filtrer",
+    "sortBy": "Trier par",
+    "priceAsc": "Prix croissant",
+    "priceDesc": "Prix décroissant",
+    "newest": "Nouveautés",
+    "popular": "Popularité",
+    "noResults": "Aucun produit trouvé"
+  },
+  "cart": {
+    "title": "Votre Panier",
+    "empty": "Votre panier est vide",
+    "subtotal": "Sous-total",
+    "shipping": "Livraison",
+    "free": "Gratuite",
+    "total": "Total",
+    "checkout": "Passer la commande",
+    "continueShopping": "Continuer vos achats",
+    "remove": "Supprimer",
+    "promoCode": "Code promo",
+    "apply": "Appliquer",
+    "addMore": "Plus que {{amount}} DA pour la livraison gratuite !"
+  },
+  "checkout": {
+    "title": "Finaliser la commande",
+    "personalInfo": "Informations personnelles",
+    "firstName": "Prénom",
+    "lastName": "Nom",
+    "phone": "Téléphone",
+    "email": "Email (optionnel)",
+    "delivery": "Adresse de livraison",
+    "wilaya": "Wilaya",
+    "commune": "Commune",
+    "address": "Adresse complète",
+    "deliveryMethod": "Mode de livraison",
+    "stopDesk": "Stop Desk (Bureau)",
+    "homeDelivery": "Livraison à domicile",
+    "payment": "Paiement",
+    "cod": "Paiement à la livraison (COD)",
+    "cib": "Carte CIB/Dahabia",
+    "baridimob": "BaridiMob",
+    "orderSummary": "Récapitulatif",
+    "placeOrder": "Confirmer la commande",
+    "notes": "Notes (optionnel)"
+  },
+  "order": {
+    "confirmed": "Commande confirmée !",
+    "thankYou": "Merci pour votre commande",
+    "orderNumber": "Numéro de commande",
+    "trackingInfo": "Vous recevrez un SMS avec les détails de suivi.",
+    "backToShop": "Retour à la boutique"
+  },
+  "auth": {
+    "login": "Connexion",
+    "register": "Inscription",
+    "email": "Email",
+    "password": "Mot de passe",
+    "confirmPassword": "Confirmer le mot de passe",
+    "forgotPassword": "Mot de passe oublié ?",
+    "noAccount": "Pas encore de compte ?",
+    "hasAccount": "Déjà un compte ?",
+    "logout": "Déconnexion"
+  },
+  "account": {
+    "title": "Mon Compte",
+    "orders": "Mes commandes",
+    "wishlist": "Ma liste de souhaits",
+    "addresses": "Mes adresses",
+    "profile": "Mon profil",
+    "noOrders": "Aucune commande pour le moment",
+    "orderStatus": {
+      "pending": "En attente",
+      "confirmed": "Confirmée",
+      "shipped": "Expédiée",
+      "delivered": "Livrée",
+      "cancelled": "Annulée"
+    }
+  },
+  "blog": {
+    "title": "Blog Beauté",
+    "readMore": "Lire la suite",
+    "share": "Partager",
+    "relatedPosts": "Articles similaires"
+  },
+  "admin": {
+    "dashboard": "Tableau de bord",
+    "products": "Produits",
+    "orders": "Commandes",
+    "customers": "Clients",
+    "analytics": "Statistiques",
+    "totalRevenue": "Chiffre d'affaires",
+    "totalOrders": "Total commandes",
+    "totalCustomers": "Total clients",
+    "avgOrder": "Panier moyen",
+    "recentOrders": "Commandes récentes",
+    "topProducts": "Produits les plus vendus"
+  },
+  "trust": {
+    "delivery": "Livraison 58 Wilayas",
+    "deliveryDesc": "Livraison rapide partout en Algérie",
+    "payment": "Paiement à la livraison",
+    "paymentDesc": "Payez uniquement à la réception",
+    "natural": "100% Naturel",
+    "naturalDesc": "Ingrédients naturels certifiés",
+    "support": "Support 7j/7",
+    "supportDesc": "Nous sommes là pour vous aider"
+  },
+  "footer": {
+    "about": "À propos",
+    "aboutText": "Lovina Skin, marque algérienne de soins naturels anti-acné. Nos produits sont formulés avec des ingrédients naturels pour une peau saine et éclatante.",
+    "quickLinks": "Liens rapides",
+    "customerService": "Service client",
+    "contact": "Contact",
+    "faq": "FAQ",
+    "shippingPolicy": "Politique de livraison",
+    "returnPolicy": "Politique de retour",
+    "terms": "Conditions générales",
+    "privacy": "Politique de confidentialité",
+    "followUs": "Suivez-nous",
+    "rights": "© 2026 Lovina Skin. Tous droits réservés.",
+    "madeIn": "Fabriqué avec ❤️ en Algérie"
+  },
+  "common": {
+    "loading": "Chargement...",
+    "error": "Une erreur est survenue",
+    "success": "Succès",
+    "save": "Enregistrer",
+    "cancel": "Annuler",
+    "delete": "Supprimer",
+    "edit": "Modifier",
+    "add": "Ajouter",
+    "close": "Fermer",
+    "submit": "Envoyer",
+    "da": "DA",
+    "search": "Rechercher"
+  }
+}
